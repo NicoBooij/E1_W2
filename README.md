@@ -3,14 +3,14 @@
 Dia's van de colleges Wiskunde 2 (hbo, Elektrotechniek, eerste jaar: complexe getallen, differentiëren en integreren)
 met gesproken uitleg, stap-voor-stap uitwerkingen, pauzes om zelf te rekenen en per dia een knop "Vraag het aan AI".
 
-Startpagina (GitHub Pages): https://nicobooij.github.io/E1_Wiskunde2/
+Startpagina (GitHub Pages): https://nicobooij.github.io/E1_W2/
 
 | Bestand | Inhoud |
 |---|---|
 | `index.html` | startpagina met alle weken |
 | `E1_W2_Gesproken_Week1_261205.html` t/m `Week8` | de spelers: dia's met gesproken uitleg |
 | `E1_W2_Presentatie_Week*_261204.pdf` | de dia's als PDF |
-| `E1_W2_Dictaat_261204.pdf` | het dictaat |
+| `E1_W2_Dictaat_261207.pdf` | het dictaat |
 | `E1_W2_Uitwerkingen_261204.pdf` | de uitwerkingen van alle opgaven |
 | `E1_W2_Formuleblad_261204.pdf` | het formuleblad |
 
