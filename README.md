@@ -10,7 +10,7 @@ Startpagina (GitHub Pages): https://nicobooij.github.io/E1_W2/
 | `index.html` | startpagina met alle weken |
 | `E1_W2_Gesproken_Week1_261205.html` t/m `Week8` | de spelers: dia's met gesproken uitleg |
 | `E1_W2_Presentatie_Week*_261204.pdf` | de dia's als PDF |
-| `E1_W2_Dictaat_261207.pdf` | het dictaat |
+| `E1_W2_Dictaat_261208.pdf` | het dictaat |
 | `E1_W2_Uitwerkingen_261204.pdf` | de uitwerkingen van alle opgaven |
 | `E1_W2_Formuleblad_261204.pdf` | het formuleblad |
 
